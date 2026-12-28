@@ -1,0 +1,90 @@
+USE campus_workshop;
+
+INSERT INTO organizer VALUES
+(1,'Alice Nguyen','+84-901-000-001'),
+(2,'Bao Tran','+84-901-000-002'),
+(3,'Chi Le','+84-901-000-003'),
+(4,'David Pham','+84-901-000-004');
+
+INSERT INTO venue VALUES
+(10,'Computer Lab A',24),
+(11,'Language Studio B',20),
+(12,'Innovation Room C',30),
+(13,'Workshop Hall D',40);
+
+INSERT INTO student VALUES
+(1001,'An Nguyen','an.nguyen@example.edu','Computer Science'),
+(1002,'Binh Tran','binh.tran@example.edu','Information Systems'),
+(1003,'Chi Pham','chi.pham@example.edu','Computer Science'),
+(1004,'Dung Le','dung.le@example.edu','Business'),
+(1005,'Giang Vo','giang.vo@example.edu','Languages'),
+(1006,'Hanh Do','hanh.do@example.edu','Computer Science'),
+(1007,'Khanh Bui','khanh.bui@example.edu','Design'),
+(1008,'Lam Ho','lam.ho@example.edu','Information Systems'),
+(1009,'Minh Vu','minh.vu@example.edu','Computer Science'),
+(1010,'Nam Phan','nam.phan@example.edu','Business'),
+(1011,'Oanh Dang','oanh.dang@example.edu','Languages'),
+(1012,'Phuc Ly','phuc.ly@example.edu','Computer Science'),
+(1013,'Quan Mai','quan.mai@example.edu','Design'),
+(1014,'Trang Nguyen','trang.nguyen@example.edu','Information Systems'),
+(1015,'Tuan Hoang','tuan.hoang@example.edu','Computer Science'),
+(1016,'Uyen Truong','uyen.truong@example.edu','Languages'),
+(1017,'Viet Do','viet.do@example.edu','Business'),
+(1018,'Xuan Le','xuan.le@example.edu','Design'),
+(1019,'Yen Pham','yen.pham@example.edu','Computer Science'),
+(1020,'Long Nguyen','long.nguyen@example.edu','Information Systems'),
+(1021,'Mai Tran','mai.tran@example.edu','Languages'),
+(1022,'Son Bui','son.bui@example.edu','Computer Science'),
+(1023,'Thao Vo','thao.vo@example.edu','Business'),
+(1024,'Zero Activity Student','zero.activity@example.edu','Undeclared');
+
+INSERT INTO workshop_event VALUES
+(201,'Python Fundamentals','2027-01-10 09:00:00',4,'lab',1,10),
+(202,'Database Design Basics','2027-01-12 13:30:00',5,'lab',1,10),
+(203,'English Speaking Clinic','2027-01-15 09:00:00',6,'clinic',2,11),
+(204,'UI/UX Design Studio','2027-01-18 14:00:00',5,'studio',3,12),
+(205,'Cybersecurity Essentials','2027-01-20 09:00:00',4,'lab',1,12),
+(206,'Public Speaking Practice','2027-01-22 10:00:00',6,'clinic',2,13),
+(207,'Creative Problem Solving','2027-01-25 13:00:00',5,'studio',4,13),
+(208,'Open Learning Showcase','2027-01-28 15:00:00',8,'studio',4,13);
+
+-- 35 active registrations; five cancelled history rows.
+INSERT INTO registration(student_id,event_id,registered_at,status) VALUES
+(1001,201,'2026-12-20 08:00:00','registered'),
+(1002,201,'2026-12-20 08:05:00','registered'),
+(1003,201,'2026-12-20 08:10:00','registered'),
+(1004,201,'2026-12-20 08:15:00','registered'),
+(1005,201,'2026-12-20 08:20:00','cancelled'),
+(1001,202,'2026-12-20 09:00:00','registered'),
+(1005,202,'2026-12-20 09:05:00','registered'),
+(1006,202,'2026-12-20 09:10:00','registered'),
+(1007,202,'2026-12-20 09:15:00','registered'),
+(1008,202,'2026-12-20 09:20:00','registered'),
+(1009,202,'2026-12-20 09:25:00','cancelled'),
+(1002,203,'2026-12-21 08:00:00','registered'),
+(1003,203,'2026-12-21 08:05:00','registered'),
+(1004,203,'2026-12-21 08:10:00','registered'),
+(1009,203,'2026-12-21 08:15:00','registered'),
+(1010,203,'2026-12-21 08:20:00','registered'),
+(1011,203,'2026-12-21 08:25:00','registered'),
+(1005,204,'2026-12-21 09:00:00','registered'),
+(1006,204,'2026-12-21 09:05:00','registered'),
+(1007,204,'2026-12-21 09:10:00','registered'),
+(1012,204,'2026-12-21 09:15:00','registered'),
+(1013,204,'2026-12-21 09:20:00','registered'),
+(1014,204,'2026-12-21 09:25:00','cancelled'),
+(1008,205,'2026-12-22 08:00:00','registered'),
+(1009,205,'2026-12-22 08:05:00','registered'),
+(1010,205,'2026-12-22 08:10:00','registered'),
+(1015,205,'2026-12-22 08:15:00','registered'),
+(1011,206,'2026-12-22 09:00:00','registered'),
+(1012,206,'2026-12-22 09:05:00','registered'),
+(1013,206,'2026-12-22 09:10:00','registered'),
+(1016,206,'2026-12-22 09:15:00','registered'),
+(1017,206,'2026-12-22 09:20:00','registered'),
+(1018,206,'2026-12-22 09:25:00','registered'),
+(1014,207,'2026-12-23 08:00:00','registered'),
+(1015,207,'2026-12-23 08:05:00','registered'),
+(1016,207,'2026-12-23 08:10:00','registered'),
+(1019,207,'2026-12-23 08:15:00','registered'),
+(1020,207,'2026-12-23 08:20:00','registered');
