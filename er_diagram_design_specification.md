@@ -100,7 +100,3 @@ Các quy tắc sau **không thể** ép buộc bằng `CHECK` constraint đơn g
 3. **Registration limit:** Số lượng bản ghi `REGISTRATION` có `status = 'registered'` của một sự kiện không được vượt quá `EVENT.capacity`.
 
 ---
-
-## 5. Lưu ý khi xuất file nộp bài cuối cùng (`XX_er_diagram.pdf`)
-- Theo quy định môn học, khi nộp chính thức trên Teams cần đổi tiền tố `XX` thành số thứ tự nhóm gồm 2 chữ số (ví dụ: `05_er_diagram.pdf`).
-- Nếu dùng ảnh sơ đồ vẽ sẵn, cần đảm bảo độ tương phản chữ và nền rõ ràng trước khi xuất PDF.
